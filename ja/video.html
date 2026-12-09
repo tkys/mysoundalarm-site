@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>保存した動画の音をアラームにする方法（TikTok・CapCut・LINE） – My Sound Alarm</title>
+<meta name="description" content="TikTok や CapCut、LINE で保存した動画を、共有から My Sound Alarm に送るだけ。鳴らす部分と時刻を選べば、その音で起きられます。">
+<link rel="canonical" href="https://mysoundalarm.com/ja/video.html">
+<link rel="alternate" hreflang="en" href="https://mysoundalarm.com/video.html">
+<link rel="alternate" hreflang="ja" href="https://mysoundalarm.com/ja/video.html">
+<link rel="alternate" hreflang="x-default" href="https://mysoundalarm.com/video.html">
+<meta property="og:title" content="保存した動画の音をアラームにする方法（TikTok・CapCut・LINE）">
+<meta property="og:description" content="TikTok や CapCut、LINE で保存した動画を、共有から My Sound Alarm に送るだけ。鳴らす部分と時刻を選べば、その音で起きられます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mysoundalarm.com/ja/video.html">
+<meta property="og:site_name" content="My Sound Alarm">
+<meta property="og:image" content="https://mysoundalarm.com/assets/img/card-ja.jpg">
+
+<link rel="icon" href="../assets/img/icon.png">
+<style>
+:root{color-scheme:light;--text:#1C1714;--muted:#5E5650;--line:#E7E2DD;--accent:#FF843B;--ink:#4A1A6B;--wave:#D6D1CC}
+/* App colors: orange (AccentColor) is for graphics only — 2.4:1 on white is too low for text; text accents use the icon's purple. */
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--text);font:18px/1.7 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+a{color:var(--ink);text-underline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0 8px;font-size:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;color:var(--text)}
+.brand img{width:32px;height:32px;border-radius:8px}
+h1,h2,h3{word-break:auto-phrase;text-wrap:balance}
+.ph{display:inline-block}
+p,li{word-break:auto-phrase}
+:lang(ko) h1,:lang(ko) h2,:lang(ko) h3,:lang(ko) p{word-break:keep-all}
+h1{font-size:clamp(32px,6.4vw,48px);line-height:1.2;letter-spacing:-.015em;margin:36px 0 14px}
+.lead{font-size:20px;color:var(--muted);margin:0 0 24px;max-width:34em}
+.badge img{height:52px;width:auto;display:block}
+.req{font-size:15px;color:var(--muted);margin:10px 0 0}
+.hstats{font-size:15px;color:var(--muted);margin:10px 0 0}
+figure{margin:44px 0 8px}
+.wavebox{position:relative;padding-bottom:26px;direction:ltr}
+.wave{display:block;width:100%;height:auto}
+.wavelabel{position:absolute;bottom:0;transform:translateX(-50%);white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink)}
+figcaption{font-size:16px;color:var(--muted);margin-top:8px}
+h2{font-size:26px;line-height:1.35;margin:56px 0 10px}
+.shot{display:block;width:100%;max-width:340px;height:auto;border:1px solid var(--line);border-radius:22px;margin:18px 0 0}
+.side{float:inline-end;width:132px;height:auto;margin-block:0 12px;margin-inline:20px 0}
+.clear{clear:both}
+@media (max-width:520px){.side{float:none;display:block;width:180px;margin:4px auto 12px}}
+h3{font-size:19px;line-height:1.4;margin:30px 0 6px}
+.faq p{margin:0;color:var(--muted)}
+.hero{display:flex;gap:32px;align-items:center}
+.hero>div{flex:1;min-width:0}
+.hero-art{width:240px;height:auto;flex:none}
+@media (max-width:560px){.hero{flex-direction:column;align-items:stretch;gap:20px}.hero-art{width:230px;align-self:center}}
+.end{margin:64px 0 0;padding-top:32px;border-top:1px solid var(--line);display:flex;gap:28px;align-items:center}
+.end h2{margin:0 0 18px}
+.end-art{width:180px;height:auto;flex:none}
+@media (max-width:560px){.end{flex-direction:column;align-items:flex-start}.end-art{width:220px}}
+.voices ul{list-style:none;margin:18px 0 0;padding:0}
+.voices li{padding:16px 0;border-top:1px solid var(--line)}
+.stars{color:var(--accent);letter-spacing:.08em;margin-right:10px}
+.rmeta{font-size:15px;color:var(--muted)}
+.voices p{margin:6px 0 0}
+.voices .tr{color:var(--muted);font-size:16px}
+.fixed{font-size:13px;color:var(--muted);margin-top:8px}
+.rsum{margin:8px 0 0;color:var(--muted);font-size:15px}
+.rating{display:flex;gap:28px;align-items:center;margin:16px 0 0}
+.score{text-align:center;flex:none}
+.big{font-size:56px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.bigstars{color:var(--accent);letter-spacing:.1em;margin-top:6px}
+.bars{flex:1;max-width:360px}
+.bar{display:flex;align-items:center;gap:10px;font-size:13px;line-height:1.6}
+.bl{width:5.5em;text-align:end;color:var(--muted);letter-spacing:.02em;font-size:11px}
+.bt{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.bf{display:block;height:100%;background:var(--accent);border-radius:3px}
+.bn{width:2em;color:var(--muted);text-align:end}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.langs{margin:40px 0 0;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px}
+.langs a[aria-current]{color:var(--text);text-decoration:none;font-weight:600}
+.doc h1{font-size:34px;margin-top:28px}
+.perms{padding-inline-start:1.2em}
+.perms li{margin:6px 0}
+.featured{margin:44px 0 0;padding:20px 22px;border-inline-start:4px solid var(--accent);background:#FFF8F2;border-radius:0 12px 12px 0}
+[dir=rtl] .featured{border-radius:12px 0 0 12px}
+.featured blockquote{margin:0}
+.featured .orig{font-size:17px;line-height:1.7;margin:0}
+.featured .tr{color:var(--muted);font-size:16px;margin:10px 0 0}
+.featured figcaption{margin-top:12px}
+footer{padding:28px 0 56px;font-size:15px;display:flex;gap:8px 20px;flex-wrap:wrap}
+.made{color:var(--muted);flex-basis:100%}
+
+.vhero{display:flex;gap:32px;align-items:center}
+.vhero>div{flex:1;min-width:0}
+.vcard{width:280px;height:auto;flex:none;border-radius:30px;box-shadow:0 18px 40px rgba(74,26,107,.16),0 2px 6px rgba(0,0,0,.06)}
+@media (max-width:560px){.vhero{flex-direction:column;align-items:stretch;gap:24px}.vcard{width:260px;align-self:center}}
+.flow{list-style:none;margin:56px 0 0;padding:0;display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.flow li{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;font-size:17px;font-weight:600;line-height:1.35}
+.flow .arrow{flex:none;align-self:center;color:var(--wave);font-size:28px;margin-top:-30px}
+.flow svg,.flow img{height:96px;width:auto;display:block}
+@media (max-width:560px){.flow{flex-direction:column;align-items:center;gap:6px}.flow .arrow{margin:0;transform:rotate(90deg)}}
+.works{margin:56px 0 0;text-align:center}
+.works .label{font-size:15px;color:var(--muted)}
+.works .names{font-size:22px;font-weight:600;margin:4px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 18px}
+.works .more{font-size:15px;color:var(--muted);font-weight:400;align-self:center}
+.hint{font-size:15px;color:var(--muted);text-align:center;margin:14px auto 0;max-width:30em}
+.vfaq{margin:64px 0 0;border-top:1px solid var(--line)}
+.vfaq details{border-bottom:1px solid var(--line);padding:14px 0}
+.vfaq summary{cursor:pointer;font-weight:600}
+.vfaq p{margin:8px 0 0;color:var(--muted)}
+.tm{font-size:13px;color:var(--muted);margin:28px 0 0}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どのアプリで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "動画や音声のファイルそのものを共有できるアプリなら使えます。TikTok（「動画を保存」のあと）、CapCut（書き出しのあと）、LINE で保存した動画、写真、ファイル、ボイスメモで確かめています。共有の一覧に My Sound Alarm が出れば使えます。"}}, {"@type": "Question", "name": "共有の一覧に My Sound Alarm が出ません", "acceptedAnswer": {"@type": "Answer", "text": "そのアプリが、動画ではなくリンクを共有しています。My Sound Alarm はリンクから動画を取り込みません。先に動画を iPhone に保存し、保存したものを共有してください。"}}, {"@type": "Question", "name": "鳴らす部分は選べますか？", "acceptedAnswer": {"@type": "Answer", "text": "選べます。カードの波形の両端を動かしてください。選んだ部分が、止めるまでくり返し鳴ります。"}}, {"@type": "Question", "name": "必要なものは？", "acceptedAnswer": {"@type": "Answer", "text": "iOS 26 以降です。アラームは Apple の AlarmKit で登録するので、マナーモードでも鳴ります。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="https://mysoundalarm.com/ja/"><img src="../assets/img/icon.png" alt="">My Sound Alarm</a>
+<a href="#languages">日本語 ▾</a></header>
+<main>
+<section class="vhero"><div>
+<h1>保存した動画を、そのままアラームに</h1>
+<p class="lead">共有して、時刻を選ぶだけ。</p>
+<a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=website&mt=8" data-pos="video_top" rel="noopener"><img src="../assets/img/badges/ja-jp.svg" alt="App Store からダウンロード" width="142" height="52"></a>
+</div><img class="vcard" src="../assets/img/card-ja.jpg" alt="My Sound Alarm のカード：音の波形、時刻のホイール、「アラームにする」ボタン" width="280" height="311"></section>
+<ol class="flow"><li><svg viewBox="0 0 80 96" aria-hidden="true"><defs><linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB27A"/><stop offset=".55" stop-color="#8A6BFF"/><stop offset="1" stop-color="#FFD36E"/></linearGradient></defs><rect x="6" y="2" width="68" height="92" rx="12" fill="url(#vg)"/><circle cx="40" cy="48" r="20" fill="#fff" fill-opacity=".92"/><path d="M40 37v20m-8-8 8 8 8-8" fill="none" stroke="#4A1A6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>動画を保存</span></li><li class="arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 176 96" aria-hidden="true"><rect x="0" y="16" width="176" height="64" rx="16" fill="#F4F1EE"/><rect x="12" y="28" width="40" height="40" rx="10" fill="#DDD7D1"/><rect x="124" y="28" width="40" height="40" rx="10" fill="#DDD7D1"/><image href="../assets/img/icon.png" x="62" y="22" width="52" height="52" clip-path="inset(0 round 12px)"/><rect x="60" y="20" width="56" height="56" rx="14" fill="none" stroke="#FF843B" stroke-width="3"/></svg><span>共有 → My Sound Alarm</span></li><li class="arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 84 96" aria-hidden="true"><rect x="2" y="2" width="80" height="92" rx="14" fill="#FFF9F5" stroke="#E7E2DD" stroke-width="2"/><text x="42" y="46" text-anchor="middle" font-size="24" font-weight="600" fill="#1C1714" font-family="-apple-system,BlinkMacSystemFont,sans-serif">7:00</text><rect x="12" y="62" width="60" height="18" rx="9" fill="#B54600"/></svg><span>時刻を選ぶ</span></li></ol>
+<section class="works"><div class="label">使えるアプリ</div>
+<p class="names"><span>TikTok</span><span>CapCut</span><span>LINE</span><span>写真</span><span>ボイスメモ</span> <span class="more">など</span></p>
+<p class="hint">一覧に My Sound Alarm が出ないときは、動画を写真アプリに保存して、写真アプリから共有してください。</p></section>
+<section class="vfaq"><h2 style="margin:28px 0 6px">よくある質問</h2><details><summary>どのアプリで使えますか？</summary><p>動画や音声のファイルそのものを共有できるアプリなら使えます。TikTok（「動画を保存」のあと）、CapCut（書き出しのあと）、LINE で保存した動画、写真、ファイル、ボイスメモで確かめています。共有の一覧に My Sound Alarm が出れば使えます。</p></details><details><summary>共有の一覧に My Sound Alarm が出ません</summary><p>そのアプリが、動画ではなくリンクを共有しています。My Sound Alarm はリンクから動画を取り込みません。先に動画を iPhone に保存し、保存したものを共有してください。</p></details><details><summary>鳴らす部分は選べますか？</summary><p>選べます。カードの波形の両端を動かしてください。選んだ部分が、止めるまでくり返し鳴ります。</p></details><details><summary>必要なものは？</summary><p>iOS 26 以降です。アラームは Apple の AlarmKit で登録するので、マナーモードでも鳴ります。</p></details></section>
+<div class="cta" style="margin:32px 0 0"><a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=website&mt=8" data-pos="video_bottom" rel="noopener"><img src="../assets/img/badges/ja-jp.svg" alt="App Store からダウンロード" width="142" height="52"></a></div>
+<p class="tm">TikTok、CapCut は各社の商標です。My Sound Alarm はこれらのサービスと提携していません。</p>
+</main>
+<nav id="languages" class="langs" aria-label="Language"><a href="https://mysoundalarm.com/video.html?lang=en" hreflang="en" lang="en">English</a> <a href="https://mysoundalarm.com/ja/video.html" hreflang="ja" lang="ja" aria-current=page>日本語</a></nav>
+<footer><span class="made">日本の個人開発者 tkys がつくっています。</span><a href="https://mysoundalarm.com/ja/">My Sound Alarm</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></footer>
+</div>
+<script>
+// Owner opt-out: open the page once with ?internal=1 on each of your devices (?internal=0 to undo).
+var csaInternal=false;try{var q=new URLSearchParams(location.search).get("internal");if(q==="1")localStorage.setItem("csa_internal","1");if(q==="0")localStorage.removeItem("csa_internal");csaInternal=localStorage.getItem("csa_internal")==="1";}catch(e){}
+if(location.hostname==="mysoundalarm.com"&&!csaInternal){
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_uuFAFy25bfEjsVPtVzRBdAiy8yyPLi7NB75MGSQeGXEo",{api_host:"https://us.i.posthog.com",persistence:"memory",person_profiles:"identified_only",disable_session_recording:true,capture_pageview:true});
+posthog.register({site_lang:"ja"});
+document.addEventListener("click",function(e){var a=e.target.closest("a.badge");if(a)posthog.capture("app_store_link_clicked",{position:a.dataset.pos||""});});
+}
+</script>
+</body>
+</html>
