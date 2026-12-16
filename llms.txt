@@ -9,8 +9,10 @@
 - [Support](https://mysoundalarm.com/support.html): Help for My Sound Alarm: file types, silent mode, snooze, and how to contact us.
 - [Privacy Policy](https://mysoundalarm.com/privacy.html): What My Sound Alarm collects and what it does not. Your sounds stay on your iPhone.
 - [Turn a saved video into your iPhone alarm](https://mysoundalarm.com/video.html): Saved a video in TikTok, CapCut or Photos? Share it to My Sound Alarm, pick the part and the time, and wake up to it tomorrow.
+- [How to use a TikTok sound as your iPhone alarm | My Sound Alarm](https://mysoundalarm.com/tiktok-sound-alarm.html): Save the TikTok video, share it to My Sound Alarm, pick the part and the time. The sound plays from your iPhone, even in Silent mode.
 - [My Sound Alarm｜好きな曲のサビを iPhone のアラームに｜動画の音も](https://mysoundalarm.com/ja/): 好きな曲のサビや動画の音を iPhone のアラームにできるアラーム アプリ。波形で選んだ部分が、止めるまでくり返し鳴ります。GarageBand なしで音声ファイルや動画から作れます。iOS 26 の AlarmKit で登録するので、マナーモードや集中モードでも鳴ります。
 - [iPhone で曲の好きな部分をアラームにする方法（サビ・GarageBand なし）](https://mysoundalarm.com/ja/howto.html): iPhone の時計アプリは、アラームの曲を頭から鳴らします。サビなど途中から鳴らすには、GarageBand で30秒以内の着信音を作るか、切り取りのできるアプリを使います。それぞれの手順と制限です。
 - [サポート](https://mysoundalarm.com/ja/support.html): My Sound Alarm のヘルプ：使えるファイル形式、マナーモード、スヌーズ、お問い合わせ方法。
 - [プライバシーポリシー](https://mysoundalarm.com/ja/privacy.html): My Sound Alarm が収集する情報と、収集しない情報。音は iPhone の中に留まります。
 - [保存した動画の音をアラームにする方法（TikTok・CapCut・LINE）](https://mysoundalarm.com/ja/video.html): TikTok や CapCut、LINE で保存した動画を、共有から My Sound Alarm に送るだけ。鳴らす部分と時刻を選べば、その音で起きられます。
+- [TikTok の音を iPhone のアラームにする方法｜My Sound Alarm](https://mysoundalarm.com/ja/tiktok-sound-alarm.html): TikTok で動画を保存して、My Sound Alarm に共有するだけ。鳴らす部分と時刻を選べば、マナーモードでもその音で起きられます。
