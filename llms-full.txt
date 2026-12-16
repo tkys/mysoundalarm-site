@@ -262,7 +262,7 @@ Tap the share arrow on the right of the video.
 Tap Download. You can also press and hold the video to download it.
 When the download finishes, a share row appears. Tap More at the end of it.
 Choose My Sound Alarm. You can also share the saved video from the Photos app later.
-Drag the ends of the waveform to the part you want, pick the time, and tap Save.
+Drag the ends of the waveform to the part you want, pick the time, and tap Set as Alarm.
 The part you chose repeats until you stop the alarm.
 What it can't do
 It can't use a TikTok link. My Sound Alarm doesn't download anything from the internet, so download the video to your iPhone first.
@@ -559,7 +559,7 @@ TikTok で、動画の右にあるシェアの矢印をタップします。
 ダウンロードが終わると、シェアの列が出ます。右端の「もっと見る」をタップします。
 共有先から My Sound Alarm を選びます。
 あとからでも、「写真」アプリから保存した動画を共有できます。
-波形の両端を動かして鳴らしたい部分を選び、時刻を選んで「保存」をタップします。
+波形の両端を動かして鳴らしたい部分を選び、時刻を選んで「アラームにする」をタップします。
 選んだ部分は、止めるまでくり返し鳴ります。
 できないこと
 TikTok のリンクからは作れません。My Sound Alarm はインターネットから何もダウンロードしないので、先に動画を iPhone に保存してください。
