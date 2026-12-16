@@ -99,6 +99,28 @@ h3{font-size:19px;line-height:1.4;margin:30px 0 6px}
 .featured figcaption{margin-top:12px}
 footer{padding:28px 0 56px;font-size:15px;display:flex;gap:8px 20px;flex-wrap:wrap}
 .made{color:var(--muted);flex-basis:100%}
+.updated{font-size:13px;color:var(--muted);flex-basis:100%}
+.voices .rating .rsum{margin:0;flex:1}
+p.more{margin:18px 0 0}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0}
+.way{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--text);font-size:15px;font-weight:600;line-height:1.35}
+.way img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line);border-radius:14px}
+.maker p{margin:0 0 10px}
+.maker .sig{color:var(--muted);font-size:16px;margin:0}
+.updates-list{list-style:none;margin:16px 0 0;padding:0}
+.updates-list li{padding:12px 0;border-top:1px solid var(--line)}
+.updates-list time{display:block;font-size:13px;color:var(--muted)}
+.updates-list p{margin:4px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:8px 0 0;color:var(--muted)}
+.otherways{margin:28px 0 0;font-size:16px;line-height:1.8}
+.otherways .lbl{color:var(--muted);margin-right:8px}
+.update{border-top:1px solid var(--line);padding:18px 0}
+.update-head{display:flex;gap:12px;align-items:baseline}
+.update-head .ver{font-size:18px;font-weight:600}
+.update-head time{font-size:15px;color:var(--muted)}
+.update p{margin:6px 0 0}
 
 .howto .intro p{margin:0 0 14px}
 .howto h2{font-size:22px;margin:48px 0 10px}
@@ -128,9 +150,10 @@ footer{padding:28px 0 56px;font-size:15px;display:flex;gap:8px 20px;flex-wrap:wr
 <section><h2>Im Vergleich</h2><div class="tablewrap"><table class="compare"><thead><tr><th></th><th>Uhr-App</th><th>GarageBand</th><th>My Sound Alarm</th></tr></thead><tbody><tr><th>Mitten im Song starten</th><td>Nein</td><td>Ja</td><td>Ja</td></tr><tr><th>Länge</th><td>Ganzer Song</td><td>Bis 30 Sekunden</td><td>Beliebig (Videos bis 10 Min.)</td></tr><tr><th>Export nötig</th><td>Nein</td><td>Ja</td><td>Nein</td></tr><tr><th>Ton eines Videos</th><td>Nein</td><td>Nein</td><td>Ja</td></tr><tr><th>Apple Music</th><td>Wenn geladen</td><td>Nur ungeschützt</td><td>Nein</td></tr></tbody></table></div><div class="cta"><a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=web-de-howto-hero&mt=8" data-pos="howto_compare" rel="noopener"><img src="../assets/img/badges/de-de.svg" alt="Laden im App Store" width="156" height="52"></a></div></section>
 <section><h2>Wenn der Anfang reicht: die Uhr-App</h2><ol class="steps"><li>Öffne in der Uhr-App den Wecker und tippe auf +.</li><li>Tippe auf Ton und wähle einen Song aus deiner Mediathek.</li><li>Tippe auf Sichern.</li></ol><ul class=notes><li>Songs von Apple Music funktionieren, wenn sie auf das iPhone geladen sind.</li></ul></section><section><h2>Wenn 30 Sekunden reichen: GarageBand</h2><p>GarageBand ist die Musik-App von Apple. Du exportierst einen Teil des Songs als Klingelton, der danach unter den Wecktönen der Uhr-App erscheint. Das braucht ein paar Schritte mehr.</p><ol class="steps"><li>Halte das GarageBand-Symbol gedrückt und erstelle eine neue Audioaufnahme.</li><li>Öffne die Spuransicht und dann den Loop-Browser.</li><li>Suche unter Dateien die Audiodatei und ziehe sie an den linken Rand der Spur.</li><li>Ziehe die Ränder der Region, bis sie höchstens 30 Sekunden lang ist, und schiebe sie ganz nach links.</li><li>Wähle unter Meine Songs den Song, tippe auf Teilen und exportiere ihn als Klingelton.</li><li>Öffne in der Uhr-App den Wecker, tippe auf Ton und wähle ihn unter den Klingeltönen.</li></ol><ul class=notes><li>Ist der Klingelton länger als 30 Sekunden, kürzt GarageBand ihn beim Export.</li><li>Songs aus der Musik-App gehen nur, wenn sie nicht geschützt sind. Geschützte Songs sind ausgegraut.</li></ul></section><section><h2>Für mehr als 30 Sekunden oder den Ton eines Videos: My Sound Alarm</h2><p>Du öffnest eine Audiodatei oder ein Video und wählst auf der Wellenform den Teil, der klingeln soll. Ein Export ist nicht nötig.</p><img class="shot" src="../assets/img/crop-en.jpg" alt="My Sound Alarm: Bildschirm zum Auswählen des Teils auf der Wellenform" width="340" height="383"><ol class="steps"><li>Tippe beim Hinzufügen eines Weckers auf Ton.</li><li>Tippe auf Audiodatei hinzufügen (MP3, AAC, WAV, M4A) oder Aus Video hinzufügen (Fotomediathek oder Dateien).</li><li>Verschiebe die Ränder der Auswahl auf der Wellenform und tippe auf Auswahl hinzufügen.</li></ol><ul class=notes><li>Audiodateien dürfen beliebig lang sein, Videos bis zu 10 Minuten.</li><li>Der gewählte Teil wiederholt sich, bis du den Wecker stoppst.</li><li>Songs aus der Musik-App, auch von Apple Music, kann die App nicht lesen.</li><li>Sie braucht iOS 26 oder neuer, weil die Wecker mit Apples AlarmKit registriert werden.</li></ul><div class="cta"><a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=web-de-howto-mid&mt=8" data-pos="howto_top" rel="noopener"><img src="../assets/img/badges/de-de.svg" alt="Laden im App Store" width="156" height="52"></a></div></section>
 <div class="cta"><a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=web-de-howto-cta&mt=8" data-pos="howto_bottom" rel="noopener"><img src="../assets/img/badges/de-de.svg" alt="Laden im App Store" width="156" height="52"></a></div>
+
 </main>
 <nav id="languages" class="langs" aria-label="Language"><a href="https://mysoundalarm.com/howto.html?lang=en" hreflang="en" lang="en">English</a> <a href="https://mysoundalarm.com/ja/howto.html" hreflang="ja" lang="ja">日本語</a> <a href="https://mysoundalarm.com/fr/howto.html" hreflang="fr" lang="fr">Français</a> <a href="https://mysoundalarm.com/de/howto.html" hreflang="de" lang="de" aria-current=page>Deutsch</a> <a href="https://mysoundalarm.com/es/howto.html" hreflang="es" lang="es">Español</a> <a href="https://mysoundalarm.com/pt-br/howto.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="https://mysoundalarm.com/it/howto.html" hreflang="it" lang="it">Italiano</a> <a href="https://mysoundalarm.com/nl/howto.html" hreflang="nl" lang="nl">Nederlands</a> <a href="https://mysoundalarm.com/ko/howto.html" hreflang="ko" lang="ko">한국어</a> <a href="https://mysoundalarm.com/zh-hans/howto.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="https://mysoundalarm.com/pl/howto.html" hreflang="pl" lang="pl">Polski</a> <a href="https://mysoundalarm.com/cs/howto.html" hreflang="cs" lang="cs">Čeština</a> <a href="https://mysoundalarm.com/ar/howto.html" hreflang="ar" lang="ar">العربية</a></nav>
-<footer><span class="made">Entwickelt von tkys, einem unabhängigen Entwickler in Japan.</span><a href="https://mysoundalarm.com/de/">My Sound Alarm</a><a href="support.html">Support</a><a href="privacy.html">Datenschutz</a></footer>
+<footer><span class="made">Entwickelt von tkys, einem unabhängigen Entwickler in Japan.</span><a href="howto.html">Ein Teil eines Songs</a><a href="../reviews.html">Bewertungen</a><a href="../updates.html">Neuigkeiten</a><a href="support.html">Support</a><a href="privacy.html">Datenschutz</a><span class="updated">Updated 2026-12-16</span></footer>
 </div>
 <script>
 // Owner opt-out: open the page once with ?internal=1 on each of your devices (?internal=0 to undo).

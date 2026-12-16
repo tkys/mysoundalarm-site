@@ -5,14 +5,10 @@ Updated: 2026-12-16
 
 Tomorrow morning, wake up to your favorite chorus
 An iPhone alarm clock app that wakes you up to your favorite part of a song or the sound from a video. The part you choose plays on repeat until you stop it.
-★4.7 · 165 App Store ratings · 60,000+ alarms rung
+★4.7 · 172 App Store ratings · 60,000+ alarms rung
 Rings in Silent mode and when a Focus is on. For iPhone with iOS 26 or later.
-How to set part of a song as your iPhone alarm →
 Chorus 0:42–1:12
 Only this part plays, over and over, until you turn it off.
-10/10
-My SoundAlarm has been incredibly helpful, and I genuinely appreciate the brilliant minds behind it. It’s impressive to see such a thoughtful and advanced feature implemented on iOS. Customizing alarm sounds has always been surprisingly difficult on iOS, so having a solution like this is truly a game-changer. Thank you to the developers for making something that solves a problem many ios users have struggled with!
-★★★★★ Philippines · 2026-10 · App Store
 Your favorite part, on repeat
 Open an audio file, a song in the Music app, a recording of your own voice, or a video you saved, and select a range on the waveform. Keep just the chorus or the whole song (up to 10 minutes from a video). When it reaches the end, it starts again.
 Rings in Silent mode
@@ -21,64 +17,33 @@ Chorus after chorus
 Group your own sounds into a playlist and wake up to a different song each time. Choose in order, shuffle, or one random song.
 Sounds from your videos
 Open a video from your photo library or the Files app, and the app takes just the sound. A trip video, or the voices of family and pets, can be your alarm too.
-Turn a saved video into an alarm →
 From the App Store
 4.7
 ★★★★★
-★★★★★ 83
-★★★★ 8
-★★★ 2
-★★ 1
-★ 3
-97 ratings on the App Store from 35 countries and regions, as of 2026-11-15.
-More than 60,000 alarms have rung with My Sound Alarm, in over 110 countries and regions in the last 30 days (as of 2026-12-1).
+172 ratings on the App Store from 36 countries and regions.
 ★★★★★ United States · 2026-11
 Amazing app great customization
 Great customization
-★★★★★ India · 2026-11
-Great App, Outstanding Performance (Genuine Review by the user of this App!!!) NOT FAKE OR PAID REW
-I can use my custom sound as ringtone instead of paying my assests to Apple for just some selected tones, I genuinely love this App a great salute to the developer, there is no other app this in the App Store this app need some publicity, and once again Thanks to the developer for making such a great App.
-★★★★☆ Japan · 2026-11
-気になったところが…
-とても使いやすくものすごく便利なのですが１個気になるところが… アラームを全て止めたのにも関わらず鳴ってしまうのはどうしたらいいんでしょうか？やはりそこは不具合なのでしょうか？でしたら改善もお願いしたいです。
-A few things I noticed…
-It’s very easy to use and extremely convenient, but there’s one thing that bothers me… Even after I stopped all the alarms, they still ring. What should I do? Is this a bug? If so, I’d appreciate a fix.
-This issue was fixed in 1.8.1.
-★★★★★ Spain · 2026-11
-Ya se me ha solucionado el problema
-Efectivamente, después de actualizar la app se me soluciona el problema de las alarmas que sonaban de vez en cuando. Me parece una de las mejores apps de alarmas que hay porque puedes despertarte con tu música favorita…
-The problem is fixed now
-Indeed, after updating the app, the problem with alarms that went off now and then is fixed. I think it’s one of the best alarm apps out there because you can wake up to your favorite music…
-This issue was fixed in 1.8.1.
-★★★★★ Philippines · 2026-10
-10/10
-My SoundAlarm has been incredibly helpful, and I genuinely appreciate the brilliant minds behind it. It’s impressive to see such a thoughtful and advanced feature implemented on iOS. Customizing alarm sounds has always been surprisingly difficult on iOS, so having a solution like this is truly a game-changer. Thank you to the developers for making something that solves a problem many ios users have struggled with!
-★★★★★ South Korea · 2026-10
-넘 조아여
-안녕하세요!
-갠적으로 전 하투하를 좋아하는데,,💫
-아이폰 알람에서는 노래 길이가
-짧게만 알람설정이 가능하더라구요.
-그래서 찾아보다 이 앱을 찾았어요!
-여기서는 폰을 잘 못쓰는 저 조차도
-영상촬영을 해서 너무나도 쉽게
-알람을 정할 수 있어요!! 🎀🎀
-내 최애 노래를 들으며 일어나니깐
-좋은게 한둘이 아니네요,, 😌
-So good
-Hi! I have a group I really love, but the iPhone alarm only lets you set a short part of a song. So I searched and found this app! Here, even I, who isn’t good with phones, can set an alarm so easily just by recording a video!! 🎀🎀 Waking up to my favorite song is good in more ways than one 😌
 ★★★★★ South Korea · 2026-09
 This app is the goat.
 It contains what i really wanted, thank you for creating this app.
-★★★☆☆ France · 2026-09
-Enlever les vibrations
-Super application qui fonctionne très bien, même en mode avion, ne pas déranger etc Seul bémol il est impossible depuis l’application d’enlever les vibrations ou de les modifier
-A great app that works very well, even in Airplane mode, Do Not Disturb and so on. The one drawback: you can't turn off or change the vibration from the app.
 ★★★★★ Spain · 2026-08
 Simply what I want for an alarm clock
-Every written review so far, in the reviewer's own words (one shortened to its title). Translations are ours.
+Read all reviews →
+How to
+Part of a song A saved video A TikTok sound
+From the maker
+I made this because I wanted it. It wakes me up every morning, and I fix what I notice while still half asleep.
+— TKYS
+Recent updates
+2026-12-14
+A clearer alarm editor, and your sound's image on the Lock Screen while snoozing.
+2026-12-10
+Share a saved video from another app and make it an alarm without opening the app.
+2026-12-06
+The sound you just imported now shows first in your library.
+See all updates →
 Questions
-Using TikTok? → How to do it
 How do I set a song as my alarm on iPhone?
 The built-in Clock app can play a song from your library, but always from the beginning. With My Sound Alarm, open an audio file (MP3, AAC, WAV or M4A) or a video, select the part you want on the waveform, and save it as the alarm sound.
 Can I use songs from Apple Music or Spotify?
@@ -97,6 +62,8 @@ How is this different from "Use as Ringtone" in the Files app on iOS 26?
 On iOS 26 and later, the Files app can turn an MP3 or M4A of 30 seconds or less into a ringtone, and you can pick it as an alarm sound. It can't trim, and longer files can't be used. My Sound Alarm lets you choose any part of a long song or video on the waveform and play up to 10 minutes.
 I picked a song in the Clock app, so why does the alarm play the default sound?
 When you pick an Apple Music song in the Clock app, the alarm can fall back to the default sound, for example if the song isn't downloaded to the iPhone. My Sound Alarm stores the sounds you import on the iPhone and plays them from there, so streaming or download status doesn't matter.
+Can I skip the alarm on holidays?
+Yes (1.8.2 or later). In a repeating alarm's settings, turn on "Don't ring on holidays". You can also choose dates that won't ring, or pause all alarms for a while.
 Can I use a song for the wake-up alarm in my Sleep Schedule?
 The wake-up alarm in the Health app's Sleep Schedule doesn't offer songs or sounds you made. To wake up to a song or the sound from a video, set the alarm in My Sound Alarm.
 Wake up to your favorite part of a song
@@ -112,7 +79,6 @@ How to set part of a song as your iPhone alarm
 The Clock app can use a song as an alarm, but it always plays from the beginning. There is no setting to start in the middle.
 To wake up to the chorus, you either make a ringtone of up to 30 seconds in GarageBand, or use an alarm app that can trim the sound.
 This page is written by the developer of one of those apps, My Sound Alarm. The Clock and GarageBand steps follow Apple's support article.
-Turn a saved video into an alarm →
 Side by side
 Clock
 GarageBand
@@ -161,6 +127,7 @@ Audio files can be any length. Videos can be up to 10 minutes.
 The selected part repeats until you stop the alarm.
 It cannot read songs from the Music app, including Apple Music.
 It needs iOS 26 or later, because alarms are registered with Apple's AlarmKit.
+Other ways: A saved video · A TikTok sound
 
 ---
 
@@ -171,7 +138,6 @@ Updated: 2026-12-16
 
 Support
 Questions, bug reports and ideas are welcome. Write to support@mysoundalarm.com in any language.
-Compare the Clock app, GarageBand and My Sound Alarm →
 What files can I use?
 Audio files in MP3, AAC, WAV or M4A, and videos (MOV, MP4) from your photo library or the Files app. You can also send a file to My Sound Alarm from another app with the Share button. Songs from streaming services such as Apple Music or Spotify are protected and can't be imported.
 How long can a sound be?
@@ -245,7 +211,7 @@ Can I choose which part plays?
 Yes. Drag the ends of the waveform on the card. The part repeats until you stop the alarm.
 What do I need?
 iOS 26 or later. Alarms are scheduled with Apple's AlarmKit, so they ring in Silent mode.
-Using TikTok? → How to do it
+Other ways: Part of a song · A TikTok sound
 TikTok and CapCut are trademarks of their respective owners. My Sound Alarm is not affiliated with them.
 
 ---
@@ -278,39 +244,17 @@ No. The sound is saved on your iPhone when you add it.
 Can I use the sound for something else?
 The sound belongs to the people who made the video. My Sound Alarm keeps it on your iPhone for your own alarm and doesn't share it.
 Wake up to the sound you saved
-Turn any saved video into an alarm →
-Set part of a song as your alarm →
+Other ways: Part of a song · A saved video
 TikTok is a trademark of its owner. My Sound Alarm is not affiliated with TikTok.
 
 ---
 
-# My Sound Alarm｜好きな曲のサビを iPhone のアラームに｜動画の音も
+# Reviews – My Sound Alarm
 
-URL: https://mysoundalarm.com/ja/
+URL: https://mysoundalarm.com/reviews.html
 Updated: 2026-12-16
 
-明日の朝は、好きな曲のサビで起きる
-曲のサビなど、いちばん好きな部分や動画の音を iPhone のアラームに。止めるまで、くり返し鳴ります。GarageBand なしで、音声ファイルや動画から作れます。
-★4.7・App Store の評価165件・鳴ったアラーム60,000回以上
-マナーモードや集中モードでも鳴ります。iOS 26 以降の iPhone 向け。
-曲の好きな部分（サビ）をアラームにする方法 →
-サビ 0:42–1:12
-止めるまで、この部分だけがくり返し鳴ります。
-10/10
-My SoundAlarm has been incredibly helpful, and I genuinely appreciate the brilliant minds behind it. It’s impressive to see such a thoughtful and advanced feature implemented on iOS. Customizing alarm sounds has always been surprisingly difficult on iOS, so having a solution like this is truly a game-changer. Thank you to the developers for making something that solves a problem many ios users have struggled with!
-10/10
-My Sound Alarm には本当に助けられました。作ってくれた開発者のみなさんに心から感謝しています。iOS でこんなに丁寧で先進的な機能が使えるのはすごいことです。iOS でアラームの音を変えるのは思っていた以上に難しかったので、このアプリがあるのは本当に画期的です。多くの iOS ユーザーが困ってきた問題を解決してくれて、ありがとうございます！
-★★★★★ フィリピン · 2026-10 · App Store
-好きな部分がくり返し鳴る
-音声ファイル、ミュージックアプリの曲、自分で録音した声、保存した動画を開いて、波形の上で範囲を選ぶだけ。サビだけを切り出しても、1曲まるごとでもかまいません（動画は最長10分）。最後まで鳴ったら、また最初から鳴ります。
-マナーモードでも鳴る
-Apple が iOS 26 で用意したアラームの仕組み（AlarmKit）を使うので、マナーモードや集中モード、アプリを閉じているときも鳴ります。ロック画面には時計アプリと同じように表示されます。
-好きなサビがつぎつぎに
-自分の音をプレイリストにまとめると、鳴るたびに違う曲で起きられます。順番どおり・シャッフル・1曲ランダムから選べます。
-動画の音もアラームに
-写真ライブラリやファイルアプリの動画を開くと、音だけを取り出してアラームにできます。旅行の動画や、家族・ペットの声も使えます。
-保存した動画をアラームにする →
-App Store のレビュー
+Reviews
 4.7
 ★★★★★
 ★★★★★ 83
@@ -318,33 +262,30 @@ App Store のレビュー
 ★★★ 2
 ★★ 1
 ★ 3
-App Store で 35 の国と地域から 97 件の評価（2026年11月15日時点）。
-My Sound Alarm で鳴ったアラームは 60,000 回以上。直近30日では 110 以上の国と地域で使われています（2026年12月1日時点）。
-★★★★★ アメリカ · 2026-11
+172 ratings on the App Store from 36 countries and regions.
+More than 60,000 alarms have rung with My Sound Alarm, in over 110 countries and regions in the last 30 days (as of 2026-12-1).
+★★★★★ United States · 2026-11
 Amazing app great customization
 Great customization
-素晴らしいアプリ。カスタマイズがとてもいい
-★★★★★ インド · 2026-11
+★★★★★ India · 2026-11
 Great App, Outstanding Performance (Genuine Review by the user of this App!!!) NOT FAKE OR PAID REW
 I can use my custom sound as ringtone instead of paying my assests to Apple for just some selected tones, I genuinely love this App a great salute to the developer, there is no other app this in the App Store this app need some publicity, and once again Thanks to the developer for making such a great App.
-素晴らしいアプリ、卓越した性能（このアプリの利用者による本物のレビュー!!! 偽物でも、お金をもらって書いたものでもありません）
-決まった着信音のために Apple にお金を払う代わりに、自分の音を着信音として使えます。このアプリが本当に好きです。開発者に大きな拍手を。App Store にこれ以外に同じアプリはありません。もっと知られてほしいです。改めて、こんな素晴らしいアプリを作ってくれてありがとうございます。
-★★★★☆ 日本 · 2026-11
+★★★★☆ Japan · 2026-11
 気になったところが…
 とても使いやすくものすごく便利なのですが１個気になるところが… アラームを全て止めたのにも関わらず鳴ってしまうのはどうしたらいいんでしょうか？やはりそこは不具合なのでしょうか？でしたら改善もお願いしたいです。
-この不具合は 1.8.1 で直しました。
-★★★★★ スペイン · 2026-11
+A few things I noticed…
+It’s very easy to use and extremely convenient, but there’s one thing that bothers me… Even after I stopped all the alarms, they still ring. What should I do? Is this a bug? If so, I’d appreciate a fix.
+This issue was fixed in 1.8.1.
+★★★★★ Spain · 2026-11
 Ya se me ha solucionado el problema
 Efectivamente, después de actualizar la app se me soluciona el problema de las alarmas que sonaban de vez en cuando. Me parece una de las mejores apps de alarmas que hay porque puedes despertarte con tu música favorita…
-もう問題は解決しました
-たしかに、アプリをアップデートしたら、ときどき勝手に鳴っていたアラームの問題が直りました。好きな音楽で目覚められるので、いまあるアラームアプリの中でも最高のひとつだと思います…
-この不具合は 1.8.1 で直しました。
-★★★★★ フィリピン · 2026-10
+The problem is fixed now
+Indeed, after updating the app, the problem with alarms that went off now and then is fixed. I think it’s one of the best alarm apps out there because you can wake up to your favorite music…
+This issue was fixed in 1.8.1.
+★★★★★ Philippines · 2026-10
 10/10
 My SoundAlarm has been incredibly helpful, and I genuinely appreciate the brilliant minds behind it. It’s impressive to see such a thoughtful and advanced feature implemented on iOS. Customizing alarm sounds has always been surprisingly difficult on iOS, so having a solution like this is truly a game-changer. Thank you to the developers for making something that solves a problem many ios users have struggled with!
-10/10
-My Sound Alarm には本当に助けられました。作ってくれた開発者のみなさんに心から感謝しています。iOS でこんなに丁寧で先進的な機能が使えるのはすごいことです。iOS でアラームの音を変えるのは思っていた以上に難しかったので、このアプリがあるのは本当に画期的です。多くの iOS ユーザーが困ってきた問題を解決してくれて、ありがとうございます！
-★★★★★ 韓国 · 2026-10
+★★★★★ South Korea · 2026-10
 넘 조아여
 안녕하세요!
 갠적으로 전 하투하를 좋아하는데,,💫
@@ -356,22 +297,91 @@ My Sound Alarm には本当に助けられました。作ってくれた開発�
 알람을 정할 수 있어요!! 🎀🎀
 내 최애 노래를 들으며 일어나니깐
 좋은게 한둘이 아니네요,, 😌
-すごくいい
-こんにちは！個人的に好きなグループがいるんですが、iPhone のアラームでは曲を短くしか設定できなくて。それで探していたら、このアプリを見つけました！ここでは、スマホが得意じゃない私でも、動画を撮るだけでとても簡単にアラームを設定できます!! 🎀🎀 大好きな曲を聴きながら起きられるので、いいことがひとつやふたつじゃありません 😌
+So good
+Hi! I have a group I really love, but the iPhone alarm only lets you set a short part of a song. So I searched and found this app! Here, even I, who isn’t good with phones, can set an alarm so easily just by recording a video!! 🎀🎀 Waking up to my favorite song is good in more ways than one 😌
+★★★★★ South Korea · 2026-09
+This app is the goat.
+It contains what i really wanted, thank you for creating this app.
+★★★☆☆ France · 2026-09
+Enlever les vibrations
+Super application qui fonctionne très bien, même en mode avion, ne pas déranger etc Seul bémol il est impossible depuis l’application d’enlever les vibrations ou de les modifier
+A great app that works very well, even in Airplane mode, Do Not Disturb and so on. The one drawback: you can't turn off or change the vibration from the app.
+★★★★★ Spain · 2026-08
+Simply what I want for an alarm clock
+Every written review so far, in the reviewer's own words (one shortened to its title). Translations are ours.
+
+---
+
+# Updates – My Sound Alarm
+
+URL: https://mysoundalarm.com/updates.html
+Updated: 2026-12-16
+
+Updates
+1.8.102026-12-14
+A clearer alarm editor, and your sound's image on the Lock Screen while snoozing.
+1.8.92026-12-10
+Share a saved video from another app and make it an alarm without opening the app.
+1.8.82026-12-06
+The sound you just imported now shows first in your library.
+1.8.72026-12-03
+Add two backup alarms in one tap.
+1.8.62026-12-02
+Put your sounds in a playlist and wake up to a different one each time.
+1.8.52026-12-01
+"Test Ring" now clearly shows when it's about to ring and when it's ringing.
+
+---
+
+# My Sound Alarm｜好きな曲のサビを iPhone のアラームに｜動画の音も
+
+URL: https://mysoundalarm.com/ja/
+Updated: 2026-12-16
+
+明日の朝は、好きな曲のサビで起きる
+曲のサビなど、いちばん好きな部分や動画の音を iPhone のアラームに。止めるまで、くり返し鳴ります。GarageBand なしで、音声ファイルや動画から作れます。
+★4.7・App Store の評価172件・鳴ったアラーム60,000回以上
+マナーモードや集中モードでも鳴ります。iOS 26 以降の iPhone 向け。
+サビ 0:42–1:12
+止めるまで、この部分だけがくり返し鳴ります。
+好きな部分がくり返し鳴る
+音声ファイル、ミュージックアプリの曲、自分で録音した声、保存した動画を開いて、波形の上で範囲を選ぶだけ。サビだけを切り出しても、1曲まるごとでもかまいません（動画は最長10分）。最後まで鳴ったら、また最初から鳴ります。
+マナーモードでも鳴る
+Apple が iOS 26 で用意したアラームの仕組み（AlarmKit）を使うので、マナーモードや集中モード、アプリを閉じているときも鳴ります。ロック画面には時計アプリと同じように表示されます。
+好きなサビがつぎつぎに
+自分の音をプレイリストにまとめると、鳴るたびに違う曲で起きられます。順番どおり・シャッフル・1曲ランダムから選べます。
+動画の音もアラームに
+写真ライブラリやファイルアプリの動画を開くと、音だけを取り出してアラームにできます。旅行の動画や、家族・ペットの声も使えます。
+App Store のレビュー
+4.7
+★★★★★
+App Store で 36 の国と地域から 172 件の評価。
+★★★★★ アメリカ · 2026-11
+Amazing app great customization
+Great customization
+素晴らしいアプリ。カスタマイズがとてもいい
 ★★★★★ 韓国 · 2026-09
 This app is the goat.
 It contains what i really wanted, thank you for creating this app.
 最高のアプリ。本当にほしかったものが入っていました。作ってくれてありがとう。
-★★★☆☆ フランス · 2026-09
-Enlever les vibrations
-Super application qui fonctionne très bien, même en mode avion, ne pas déranger etc Seul bémol il est impossible depuis l’application d’enlever les vibrations ou de les modifier
-とてもよく動くアプリ。機内モードやおやすみモードでも鳴ります。唯一の難点は、アプリからバイブレーションを切ったり変えたりできないこと。
 ★★★★★ スペイン · 2026-08
 Simply what I want for an alarm clock
 目覚ましに求めていたものそのもの
-これまでに書かれたレビューを原文のまま載せています（1件はタイトルのみ）。訳は当サイトによるものです。
+すべてのレビューを読む →
+使い方
+曲の好きな部分 保存した動画 TikTok の音
+作っている人から
+自分が欲しくて作りました。毎朝これで起きていて、寝ぼけながら気づいたことを直しています。
+— TKYS
+最近の更新
+2026-12-14
+アラームの編集画面が見やすくなり、スヌーズ中はロック画面に音の画像が出るようになりました。
+2026-12-10
+ほかのアプリで保存した動画を共有すると、アプリを開かずにアラームにできるようになりました。
+2026-12-06
+取り込んだばかりの音が、ライブラリのいちばん上に出るようになりました。
+更新をすべて見る →
 よくある質問
-TikTok の場合 → やり方
 iPhone で好きな曲をアラームにするには？
 iPhone 標準の時計アプリでもライブラリの曲を選べますが、鳴るのは曲の頭からです。My Sound Alarm なら、音声ファイル（MP3・AAC・WAV・M4A）や動画を開いて、波形で好きな部分を選び、アラームの音として保存できます。
 Apple Music や Spotify の曲は使えますか？
@@ -407,7 +417,6 @@ iPhone で曲の好きな部分をアラームにする方法
 時計アプリでも曲をアラームにできますが、鳴るのは曲の頭からです。途中から鳴らす設定はありません。
 サビから鳴らしたいときは、GarageBand で30秒以内の着信音を作るか、音を切り取れるアラームアプリを使います。
 このページは、そうしたアプリの一つ My Sound Alarm の開発者が書いています。時計アプリと GarageBand の手順は Apple のサポート情報に沿っています。
-保存した動画をアラームにする →
 並べると
 時計
 GarageBand
@@ -456,6 +465,7 @@ Apple の作曲アプリ GarageBand で、曲の一部を着信音として書�
 選んだ部分は、止めるまでくり返し鳴ります。
 ミュージックアプリの曲（Apple Music を含む）は読み込めません。
 Apple の AlarmKit でアラームを登録するため、iOS 26 以降が必要です。
+ほかのやり方: 保存した動画 · TikTok の音
 
 ---
 
@@ -466,7 +476,6 @@ Updated: 2026-12-16
 
 サポート
 ご質問・不具合のご報告・ご要望は support@mysoundalarm.com までお送りください。どの言語でもかまいません。
-時計アプリ・GarageBand・My Sound Alarm のやり方を比べる →
 どんなファイルが使えますか？
 MP3・AAC・WAV・M4A の音声ファイルと、写真ライブラリやファイルアプリにある動画（MOV・MP4）が使えます。ほかのアプリの共有ボタンから My Sound Alarm に送ることもできます。Apple Music や Spotify などの配信サービスの曲は保護されているため取り込めません。
 音の長さに制限はありますか？
@@ -541,7 +550,7 @@ TikTok CapCut LINE 写真 ボイスメモ など
 選べます。カードの波形の両端を動かしてください。選んだ部分が、止めるまでくり返し鳴ります。
 必要なものは？
 iOS 26 以降です。アラームは Apple の AlarmKit で登録するので、マナーモードでも鳴ります。
-TikTok の場合 → やり方
+ほかのやり方: 曲の好きな部分 · TikTok の音
 TikTok、CapCut は各社の商標です。My Sound Alarm はこれらのサービスと提携していません。
 
 ---
@@ -575,6 +584,94 @@ TikTok がリンクを共有しているためです。先に「ダウンロー�
 取り込んだ音をほかに使えますか？
 音は動画を作った人のものです。My Sound Alarm は、あなたのアラームのためだけに iPhone の中に置き、ほかに共有しません。
 保存した音で起きる
-保存した動画をアラームにする →
-曲の好きな部分をアラームにする →
+ほかのやり方: 曲の好きな部分 · 保存した動画
 TikTok は各社の商標です。My Sound Alarm は TikTok と提携していません。
+
+---
+
+# レビュー – My Sound Alarm
+
+URL: https://mysoundalarm.com/ja/reviews.html
+Updated: 2026-12-16
+
+レビュー
+4.7
+★★★★★
+★★★★★ 83
+★★★★ 8
+★★★ 2
+★★ 1
+★ 3
+App Store で 36 の国と地域から 172 件の評価。
+My Sound Alarm で鳴ったアラームは 60,000 回以上。直近30日では 110 以上の国と地域で使われています（2026年12月1日時点）。
+★★★★★ アメリカ · 2026-11
+Amazing app great customization
+Great customization
+素晴らしいアプリ。カスタマイズがとてもいい
+★★★★★ インド · 2026-11
+Great App, Outstanding Performance (Genuine Review by the user of this App!!!) NOT FAKE OR PAID REW
+I can use my custom sound as ringtone instead of paying my assests to Apple for just some selected tones, I genuinely love this App a great salute to the developer, there is no other app this in the App Store this app need some publicity, and once again Thanks to the developer for making such a great App.
+素晴らしいアプリ、卓越した性能（このアプリの利用者による本物のレビュー!!! 偽物でも、お金をもらって書いたものでもありません）
+決まった着信音のために Apple にお金を払う代わりに、自分の音を着信音として使えます。このアプリが本当に好きです。開発者に大きな拍手を。App Store にこれ以外に同じアプリはありません。もっと知られてほしいです。改めて、こんな素晴らしいアプリを作ってくれてありがとうございます。
+★★★★☆ 日本 · 2026-11
+気になったところが…
+とても使いやすくものすごく便利なのですが１個気になるところが… アラームを全て止めたのにも関わらず鳴ってしまうのはどうしたらいいんでしょうか？やはりそこは不具合なのでしょうか？でしたら改善もお願いしたいです。
+この不具合は 1.8.1 で直しました。
+★★★★★ スペイン · 2026-11
+Ya se me ha solucionado el problema
+Efectivamente, después de actualizar la app se me soluciona el problema de las alarmas que sonaban de vez en cuando. Me parece una de las mejores apps de alarmas que hay porque puedes despertarte con tu música favorita…
+もう問題は解決しました
+たしかに、アプリをアップデートしたら、ときどき勝手に鳴っていたアラームの問題が直りました。好きな音楽で目覚められるので、いまあるアラームアプリの中でも最高のひとつだと思います…
+この不具合は 1.8.1 で直しました。
+★★★★★ フィリピン · 2026-10
+10/10
+My SoundAlarm has been incredibly helpful, and I genuinely appreciate the brilliant minds behind it. It’s impressive to see such a thoughtful and advanced feature implemented on iOS. Customizing alarm sounds has always been surprisingly difficult on iOS, so having a solution like this is truly a game-changer. Thank you to the developers for making something that solves a problem many ios users have struggled with!
+10/10
+My Sound Alarm には本当に助けられました。作ってくれた開発者のみなさんに心から感謝しています。iOS でこんなに丁寧で先進的な機能が使えるのはすごいことです。iOS でアラームの音を変えるのは思っていた以上に難しかったので、このアプリがあるのは本当に画期的です。多くの iOS ユーザーが困ってきた問題を解決してくれて、ありがとうございます！
+★★★★★ 韓国 · 2026-10
+넘 조아여
+안녕하세요!
+갠적으로 전 하투하를 좋아하는데,,💫
+아이폰 알람에서는 노래 길이가
+짧게만 알람설정이 가능하더라구요.
+그래서 찾아보다 이 앱을 찾았어요!
+여기서는 폰을 잘 못쓰는 저 조차도
+영상촬영을 해서 너무나도 쉽게
+알람을 정할 수 있어요!! 🎀🎀
+내 최애 노래를 들으며 일어나니깐
+좋은게 한둘이 아니네요,, 😌
+すごくいい
+こんにちは！個人的に好きなグループがいるんですが、iPhone のアラームでは曲を短くしか設定できなくて。それで探していたら、このアプリを見つけました！ここでは、スマホが得意じゃない私でも、動画を撮るだけでとても簡単にアラームを設定できます!! 🎀🎀 大好きな曲を聴きながら起きられるので、いいことがひとつやふたつじゃありません 😌
+★★★★★ 韓国 · 2026-09
+This app is the goat.
+It contains what i really wanted, thank you for creating this app.
+最高のアプリ。本当にほしかったものが入っていました。作ってくれてありがとう。
+★★★☆☆ フランス · 2026-09
+Enlever les vibrations
+Super application qui fonctionne très bien, même en mode avion, ne pas déranger etc Seul bémol il est impossible depuis l’application d’enlever les vibrations ou de les modifier
+とてもよく動くアプリ。機内モードやおやすみモードでも鳴ります。唯一の難点は、アプリからバイブレーションを切ったり変えたりできないこと。
+★★★★★ スペイン · 2026-08
+Simply what I want for an alarm clock
+目覚ましに求めていたものそのもの
+これまでに書かれたレビューを原文のまま載せています（1件はタイトルのみ）。訳は当サイトによるものです。
+
+---
+
+# 更新 – My Sound Alarm
+
+URL: https://mysoundalarm.com/ja/updates.html
+Updated: 2026-12-16
+
+更新
+1.8.102026-12-14
+アラームの編集画面が見やすくなり、スヌーズ中はロック画面に音の画像が出るようになりました。
+1.8.92026-12-10
+ほかのアプリで保存した動画を共有すると、アプリを開かずにアラームにできるようになりました。
+1.8.82026-12-06
+取り込んだばかりの音が、ライブラリのいちばん上に出るようになりました。
+1.8.72026-12-03
+念のためのアラームを、ひと押しで2本並べられるようになりました。
+1.8.62026-12-02
+好きな音をプレイリストにまとめて、鳴るたびに違う音で起きられるようになりました。
+1.8.52026-12-01
+「試しに鳴らす」が、鳴るまでと鳴っている間で分かりやすくなりました。
