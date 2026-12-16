@@ -256,25 +256,21 @@ URL: https://mysoundalarm.com/tiktok-sound-alarm.html
 Updated: 2026-12-16
 
 Use a TikTok sound as your iPhone alarm
-Save the video in TikTok, share it to My Sound Alarm, and pick the part you want to hear. It rings from your iPhone, even in Silent mode.
-Save video
-→
-Share → My Sound Alarm
-→
-Pick a part and a time
+Download the video in TikTok, share it to My Sound Alarm, and pick the part you want to hear. It rings from your iPhone, even in Silent mode.
 How to do it
-In TikTok, tap Share on the video, then Save video.
-When it finishes saving, tap More in the share options and choose My Sound Alarm. You can also share the saved video from the Photos app.
-Drag the ends of the waveform to the part you want.
-Pick the time and tap Save.
+Tap the share arrow on the right of the video.
+Tap Download. You can also press and hold the video to download it.
+When the download finishes, a share row appears. Tap More at the end of it.
+Choose My Sound Alarm. You can also share the saved video from the Photos app later.
+Drag the ends of the waveform to the part you want, pick the time, and tap Save.
 The part you chose repeats until you stop the alarm.
 What it can't do
-It can't use a TikTok link. My Sound Alarm doesn't download anything from the internet, so save the video to your iPhone first.
-If Save video isn't in the share menu, the creator has turned off downloads. Choose another video.
+It can't use a TikTok link. My Sound Alarm doesn't download anything from the internet, so download the video to your iPhone first.
+If Download isn't in the share menu, the creator has turned off downloads. Choose another video.
 Videos can be up to 10 minutes long.
 Questions
 Why isn't My Sound Alarm in the share list?
-TikTok is sharing a link, not the video. Tap Save video first, then share the saved video. If you still don't see it, share the video from the Photos app.
+TikTok is sharing a link, not the video. Tap Download first, then share the saved video. If you still don't see it, share the video from the Photos app.
 Does it ring when my iPhone is on silent?
 Yes. Alarms are scheduled with Apple's AlarmKit, so they ring in Silent mode and when a Focus is on. It needs iOS 26 or later.
 Do I need an internet connection in the morning?
@@ -556,25 +552,22 @@ URL: https://mysoundalarm.com/ja/tiktok-sound-alarm.html
 Updated: 2026-12-16
 
 TikTok の音を iPhone のアラームにする
-TikTok で動画を保存して、My Sound Alarm に共有します。鳴らしたい部分を選べば、マナーモードでもその音で鳴ります。
-動画を保存
-→
-共有 → My Sound Alarm
-→
-部分と時刻を選ぶ
+TikTok で動画をダウンロードして、My Sound Alarm に共有します。鳴らしたい部分を選べば、マナーモードでもその音で鳴ります。
 やり方
-TikTok で動画の「シェア」をタップし、「動画を保存」を選びます。
-保存が終わったら、表示される共有先の「もっと見る」から My Sound Alarm を選びます。「写真」アプリから、保存した動画を共有してもかまいません。
-波形の両端を動かして、鳴らしたい部分を選びます。
-時刻を選んで「保存」をタップします。
+TikTok で、動画の右にあるシェアの矢印をタップします。
+「ダウンロード」をタップします。動画を長押ししても、ダウンロードできます。
+ダウンロードが終わると、シェアの列が出ます。右端の「もっと見る」をタップします。
+共有先から My Sound Alarm を選びます。
+あとからでも、「写真」アプリから保存した動画を共有できます。
+波形の両端を動かして鳴らしたい部分を選び、時刻を選んで「保存」をタップします。
 選んだ部分は、止めるまでくり返し鳴ります。
 できないこと
 TikTok のリンクからは作れません。My Sound Alarm はインターネットから何もダウンロードしないので、先に動画を iPhone に保存してください。
-「動画を保存」が出ないときは、投稿した人がダウンロードを許可していません。別の動画を選んでください。
+「ダウンロード」が出ないときは、投稿した人がダウンロードを許可していません。別の動画を選んでください。
 動画は10分までです。
 よくある質問
 共有先に My Sound Alarm が出ません。
-TikTok がリンクを共有しているためです。先に「動画を保存」をして、保存した動画を共有してください。それでも出ないときは、「写真」アプリから共有してください。
+TikTok がリンクを共有しているためです。先に「ダウンロード」をして、そのあとに出る「もっと見る」から共有してください。それでも出ないときは、「写真」アプリから共有してください。
 マナーモードでも鳴りますか？
 鳴ります。Apple の AlarmKit でアラームを登録するので、マナーモードや集中モードでも鳴ります。iOS 26 以降が必要です。
 朝、インターネットにつながっていなくても鳴りますか？
