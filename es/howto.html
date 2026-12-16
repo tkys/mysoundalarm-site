@@ -99,6 +99,28 @@ h3{font-size:19px;line-height:1.4;margin:30px 0 6px}
 .featured figcaption{margin-top:12px}
 footer{padding:28px 0 56px;font-size:15px;display:flex;gap:8px 20px;flex-wrap:wrap}
 .made{color:var(--muted);flex-basis:100%}
+.updated{font-size:13px;color:var(--muted);flex-basis:100%}
+.voices .rating .rsum{margin:0;flex:1}
+p.more{margin:18px 0 0}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0}
+.way{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--text);font-size:15px;font-weight:600;line-height:1.35}
+.way img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line);border-radius:14px}
+.maker p{margin:0 0 10px}
+.maker .sig{color:var(--muted);font-size:16px;margin:0}
+.updates-list{list-style:none;margin:16px 0 0;padding:0}
+.updates-list li{padding:12px 0;border-top:1px solid var(--line)}
+.updates-list time{display:block;font-size:13px;color:var(--muted)}
+.updates-list p{margin:4px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:8px 0 0;color:var(--muted)}
+.otherways{margin:28px 0 0;font-size:16px;line-height:1.8}
+.otherways .lbl{color:var(--muted);margin-right:8px}
+.update{border-top:1px solid var(--line);padding:18px 0}
+.update-head{display:flex;gap:12px;align-items:baseline}
+.update-head .ver{font-size:18px;font-weight:600}
+.update-head time{font-size:15px;color:var(--muted)}
+.update p{margin:6px 0 0}
 
 .howto .intro p{margin:0 0 14px}
 .howto h2{font-size:22px;margin:48px 0 10px}
@@ -128,9 +150,10 @@ footer{padding:28px 0 56px;font-size:15px;display:flex;gap:8px 20px;flex-wrap:wr
 <section><h2>Lado a lado</h2><div class="tablewrap"><table class="compare"><thead><tr><th></th><th>Reloj</th><th>GarageBand</th><th>My Sound Alarm</th></tr></thead><tbody><tr><th>Empezar a mitad</th><td>No</td><td>Sí</td><td>Sí</td></tr><tr><th>Duración</th><td>Canción entera</td><td>Hasta 30 segundos</td><td>Sin límite (vídeos hasta 10 min)</td></tr><tr><th>Exportar</th><td>No</td><td>Sí</td><td>No</td></tr><tr><th>Sonido de un vídeo</th><td>No</td><td>No</td><td>Sí</td></tr><tr><th>Apple Music</th><td>Si está descargada</td><td>Solo sin protección</td><td>No</td></tr></tbody></table></div><div class="cta"><a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=web-es-howto-hero&mt=8" data-pos="howto_compare" rel="noopener"><img src="../assets/img/badges/es-es.svg" alt="Descargar en el App Store" width="156" height="52"></a></div></section>
 <section><h2>Si te vale desde el principio: la app Reloj</h2><ol class="steps"><li>En Reloj, abre Alarmas y toca +.</li><li>Toca Sonido y elige una canción de tu biblioteca.</li><li>Toca Guardar.</li></ol><ul class=notes><li>Las canciones de Apple Music funcionan si están descargadas en el iPhone.</li></ul></section><section><h2>Si te bastan 30 segundos: GarageBand</h2><p>GarageBand es la app de música de Apple. Exportas una parte de la canción como tono, y ese tono aparece después entre los sonidos de alarma de Reloj. Requiere más pasos.</p><ol class="steps"><li>Mantén pulsado el icono de GarageBand y crea una nueva grabación de audio.</li><li>Abre la vista de pistas y luego el explorador de loops.</li><li>En Archivos, busca el archivo de audio y arrástralo al borde izquierdo de la pista.</li><li>Arrastra los extremos de la región hasta que dure 30 segundos o menos y muévela del todo a la izquierda.</li><li>En Mis canciones, selecciona la canción, toca Compartir y exporta como tono.</li><li>En Reloj, abre la alarma, toca Sonido y elígelo entre los tonos.</li></ol><ul class=notes><li>Si el tono dura más de 30 segundos, GarageBand lo acorta al exportarlo.</li><li>Las canciones de la app Música solo sirven si no están protegidas. Las protegidas aparecen en gris.</li></ul></section><section><h2>Para más de 30 segundos o el sonido de un vídeo: My Sound Alarm</h2><p>Abres un archivo de audio o un vídeo y eliges en la forma de onda la parte que suena. No hay que exportar nada.</p><img class="shot" src="../assets/img/crop-en.jpg" alt="Pantalla de My Sound Alarm para elegir la parte que suena en la forma de onda" width="340" height="383"><ol class="steps"><li>Al añadir una alarma, toca Sonido.</li><li>Toca Añadir archivo de audio (MP3, AAC, WAV, M4A) o Añadir desde vídeo (fototeca o Archivos).</li><li>Mueve los extremos de la selección en la forma de onda y toca Añadir selección.</li></ol><ul class=notes><li>Los archivos de audio pueden durar lo que sea. Los vídeos, hasta 10 minutos.</li><li>La parte elegida se repite hasta que detienes la alarma.</li><li>No puede leer canciones de la app Música, tampoco de Apple Music.</li><li>Necesita iOS 26 o posterior, porque las alarmas se registran con AlarmKit de Apple.</li></ul><div class="cta"><a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=web-es-howto-mid&mt=8" data-pos="howto_top" rel="noopener"><img src="../assets/img/badges/es-es.svg" alt="Descargar en el App Store" width="156" height="52"></a></div></section>
 <div class="cta"><a class="badge" href="https://apps.apple.com/app/apple-store/id6760616800?pt=128010919&ct=web-es-howto-cta&mt=8" data-pos="howto_bottom" rel="noopener"><img src="../assets/img/badges/es-es.svg" alt="Descargar en el App Store" width="156" height="52"></a></div>
+
 </main>
 <nav id="languages" class="langs" aria-label="Language"><a href="https://mysoundalarm.com/howto.html?lang=en" hreflang="en" lang="en">English</a> <a href="https://mysoundalarm.com/ja/howto.html" hreflang="ja" lang="ja">日本語</a> <a href="https://mysoundalarm.com/fr/howto.html" hreflang="fr" lang="fr">Français</a> <a href="https://mysoundalarm.com/de/howto.html" hreflang="de" lang="de">Deutsch</a> <a href="https://mysoundalarm.com/es/howto.html" hreflang="es" lang="es" aria-current=page>Español</a> <a href="https://mysoundalarm.com/pt-br/howto.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="https://mysoundalarm.com/it/howto.html" hreflang="it" lang="it">Italiano</a> <a href="https://mysoundalarm.com/nl/howto.html" hreflang="nl" lang="nl">Nederlands</a> <a href="https://mysoundalarm.com/ko/howto.html" hreflang="ko" lang="ko">한국어</a> <a href="https://mysoundalarm.com/zh-hans/howto.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="https://mysoundalarm.com/pl/howto.html" hreflang="pl" lang="pl">Polski</a> <a href="https://mysoundalarm.com/cs/howto.html" hreflang="cs" lang="cs">Čeština</a> <a href="https://mysoundalarm.com/ar/howto.html" hreflang="ar" lang="ar">العربية</a></nav>
-<footer><span class="made">Creada por tkys, un desarrollador independiente en Japón.</span><a href="https://mysoundalarm.com/es/">My Sound Alarm</a><a href="support.html">Soporte</a><a href="privacy.html">Privacidad</a></footer>
+<footer><span class="made">Creada por TKYS, un desarrollador independiente en Japón.</span><a href="howto.html">Una parte de una canción</a><a href="../reviews.html">Reseñas</a><a href="../updates.html">Novedades</a><a href="support.html">Soporte</a><a href="privacy.html">Privacidad</a><span class="updated">Updated 2026-12-16</span></footer>
 </div>
 <script>
 // Owner opt-out: open the page once with ?internal=1 on each of your devices (?internal=0 to undo).
