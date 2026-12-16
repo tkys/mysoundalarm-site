@@ -258,10 +258,11 @@ Updated: 2026-12-16
 Use a TikTok sound as your iPhone alarm
 Download the video in TikTok, share it to My Sound Alarm, and pick the part you want to hear. It rings from your iPhone, even in Silent mode.
 How to do it
-In TikTok, tap Share on the video, then Download. You can also press and hold the video to download it.
-When the download finishes, tap More at the end of the share row and choose My Sound Alarm. You can also share the saved video from the Photos app later.
-Drag the ends of the waveform to the part you want.
-Pick the time and tap Save.
+Tap the share arrow on the right of the video.
+Tap Download. You can also press and hold the video to download it.
+When the download finishes, a share row appears. Tap More at the end of it.
+Choose My Sound Alarm. You can also share the saved video from the Photos app later.
+Drag the ends of the waveform to the part you want, pick the time, and tap Save.
 The part you chose repeats until you stop the alarm.
 What it can't do
 It can't use a TikTok link. My Sound Alarm doesn't download anything from the internet, so download the video to your iPhone first.
