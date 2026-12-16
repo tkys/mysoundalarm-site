@@ -194,11 +194,7 @@ Updated: 2026-12-16
 
 Saved a video? Wake up to it.
 Share it, pick a time. Done.
-Save the video
-→
-Share → My Sound Alarm
-→
-Pick a time
+In the share sheet, tap My Sound Alarm.
 Works with
 TikTok CapCut Photos Voice Memos and more
 Don't see My Sound Alarm in the list? Save the video to Photos, then share it from Photos.
@@ -533,11 +529,7 @@ Updated: 2026-12-16
 
 保存した動画を、そのままアラームに
 共有して、時刻を選ぶだけ。
-動画を保存
-→
-共有 → My Sound Alarm
-→
-時刻を選ぶ
+共有の一覧から、My Sound Alarm を選びます。
 使えるアプリ
 TikTok CapCut LINE 写真 ボイスメモ など
 一覧に My Sound Alarm が出ないときは、動画を写真アプリに保存して、写真アプリから共有してください。
