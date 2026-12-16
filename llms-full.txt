@@ -257,11 +257,11 @@ Updated: 2026-12-16
 Reviews
 4.7
 ★★★★★
-★★★★★ 83
-★★★★ 8
-★★★ 2
-★★ 1
-★ 3
+★★★★★
+★★★★
+★★★
+★★
+★
 172 ratings on the App Store from 36 countries and regions.
 More than 60,000 alarms have rung with My Sound Alarm, in over 110 countries and regions in the last 30 days (as of 2026-12-1).
 ★★★★★ United States · 2026-11
@@ -368,7 +368,7 @@ It contains what i really wanted, thank you for creating this app.
 Simply what I want for an alarm clock
 目覚ましに求めていたものそのもの
 すべてのレビューを読む →
-使い方
+やり方
 曲の好きな部分 保存した動画 TikTok の音
 作っている人から
 自分が欲しくて作りました。毎朝これで起きていて、寝ぼけながら気づいたことを直しています。
@@ -465,7 +465,7 @@ Apple の作曲アプリ GarageBand で、曲の一部を着信音として書�
 選んだ部分は、止めるまでくり返し鳴ります。
 ミュージックアプリの曲（Apple Music を含む）は読み込めません。
 Apple の AlarmKit でアラームを登録するため、iOS 26 以降が必要です。
-ほかのやり方: 保存した動画 · TikTok の音
+ほかのやり方 保存した動画 · TikTok の音
 
 ---
 
@@ -550,7 +550,7 @@ TikTok CapCut LINE 写真 ボイスメモ など
 選べます。カードの波形の両端を動かしてください。選んだ部分が、止めるまでくり返し鳴ります。
 必要なものは？
 iOS 26 以降です。アラームは Apple の AlarmKit で登録するので、マナーモードでも鳴ります。
-ほかのやり方: 曲の好きな部分 · TikTok の音
+ほかのやり方 曲の好きな部分 · TikTok の音
 TikTok、CapCut は各社の商標です。My Sound Alarm はこれらのサービスと提携していません。
 
 ---
@@ -584,7 +584,7 @@ TikTok がリンクを共有しているためです。先に「ダウンロー�
 取り込んだ音をほかに使えますか？
 音は動画を作った人のものです。My Sound Alarm は、あなたのアラームのためだけに iPhone の中に置き、ほかに共有しません。
 保存した音で起きる
-ほかのやり方: 曲の好きな部分 · 保存した動画
+ほかのやり方 曲の好きな部分 · 保存した動画
 TikTok は各社の商標です。My Sound Alarm は TikTok と提携していません。
 
 ---
@@ -597,11 +597,11 @@ Updated: 2026-12-16
 レビュー
 4.7
 ★★★★★
-★★★★★ 83
-★★★★ 8
-★★★ 2
-★★ 1
-★ 3
+★★★★★
+★★★★
+★★★
+★★
+★
 App Store で 36 の国と地域から 172 件の評価。
 My Sound Alarm で鳴ったアラームは 60,000 回以上。直近30日では 110 以上の国と地域で使われています（2026年12月1日時点）。
 ★★★★★ アメリカ · 2026-11
@@ -662,7 +662,7 @@ Simply what I want for an alarm clock
 URL: https://mysoundalarm.com/ja/updates.html
 Updated: 2026-12-16
 
-更新
+更新の記録
 1.8.102026-12-14
 アラームの編集画面が見やすくなり、スヌーズ中はロック画面に音の画像が出るようになりました。
 1.8.92026-12-10
