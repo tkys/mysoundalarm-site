@@ -115,17 +115,12 @@ Sound of a video
 No
 No
 Yes
-Apple Music songs
-Downloaded songs
-Unprotected songs only
-No
 If the start of the song is fine: the Clock app
 In Clock, open Alarms and tap +.
 Tap Sound, then Pick a song.
 Choose the song and tap Save.
-Apple Music songs work if they are downloaded to your iPhone.
 If 30 seconds is enough: GarageBand
-GarageBand is Apple's music app. You export part of a song as a ringtone, and the ringtone then shows up in the Clock app's alarm sounds. It takes a few more taps.
+GarageBand is Apple's app for recording music. You export part of a song as a ringtone, and the ringtone then shows up in the Clock app's alarm sounds. It takes a few more taps.
 Touch and hold the GarageBand icon and tap Create New Audio Recording.
 Tap the Tracks button, then the Loop Browser button.
 Tap Files, then Browse items from the Files app. Touch and hold the file and drag it to the left edge of the track.
@@ -133,7 +128,6 @@ Drag the edges of the region until it is 30 seconds or shorter, then move it all
 Go to My Songs, select the song, tap Share, then Ringtone, then Export.
 In Clock, open the alarm, tap Sound and pick it from Ringtones.
 If the ringtone is longer than 30 seconds, GarageBand shortens it when you export.
-Songs from the Music app work only if they are not protected. Protected songs are grayed out.
 For more than 30 seconds, or the sound of a video: My Sound Alarm
 You open an audio file or a video, and choose the part to play on its waveform. There is no export step.
 When you add an alarm, tap Sound.
@@ -141,7 +135,7 @@ Tap Add Audio File (MP3, AAC, WAV, M4A) or Add from Video (photo library or File
 Drag the ends of the selection on the waveform, then tap Add Selection.
 Audio files can be any length. Videos can be up to 10 minutes.
 The selected part repeats until you stop the alarm.
-It cannot read songs from the Music app, including Apple Music.
+Songs from streaming services such as Apple Music and Spotify cannot be imported.
 It needs iOS 26 or later, because alarms are registered with Apple's AlarmKit.
 Other ways: A saved video · A TikTok sound
 
@@ -462,15 +456,10 @@ My Sound Alarm
 使えない
 使えない
 使える
-Apple Music の曲
-ダウンロード済みなら使える
-保護されていない曲だけ
-使えない
 頭から鳴ればいいなら：時計アプリ
 時計アプリの「アラーム」で「＋」をタップ。
 「サウンド」→「曲を選択」をタップ。
 曲を選んで「保存」。
-Apple Music の曲は、iPhone にダウンロードしてあれば選べます。
 30秒以内でいいなら：GarageBand
 Apple の作曲アプリ GarageBand で、曲の一部を着信音として書き出します。書き出した着信音は、時計アプリのアラームでも選べます。タップする回数は多めです。
 ホーム画面で GarageBand のアイコンを長押しし、「新規オーディオレコーディングを作成」をタップ。
@@ -480,7 +469,6 @@ Apple の作曲アプリ GarageBand で、曲の一部を着信音として書�
 「My Songs」で曲を選び、共有ボタン →「着信音」→「書き出し」。
 時計アプリでアラームの「サウンド」を開き、「着信音」の一覧から選ぶ。
 30秒を超えていると、書き出すときに自動で短くなります。
-ミュージックアプリの曲は、保護されていないものだけ使えます。保護された曲はグレーで表示され、選べません。
 30秒を超えたい、動画の音を使いたいなら：My Sound Alarm
 音声ファイルか動画を開き、波形の上で鳴らす部分を選ぶアラームアプリです。書き出しの手順はありません。
 アラームを追加するときに「サウンド」をタップ。
@@ -488,7 +476,7 @@ Apple の作曲アプリ GarageBand で、曲の一部を着信音として書�
 波形の上で範囲の両端を動かし、「この範囲を追加」をタップ。
 音声ファイルは長さの制限がありません。動画は10分までです。
 選んだ部分は、止めるまでくり返し鳴ります。
-ミュージックアプリの曲（Apple Music を含む）は読み込めません。
+Apple Music や Spotify などの配信サービスの曲は取り込めません。
 Apple の AlarmKit でアラームを登録するため、iOS 26 以降が必要です。
 ほかのやり方 保存した動画 · TikTok の音
 
