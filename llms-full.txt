@@ -1,7 +1,7 @@
 # My Sound Alarm: set part of a song or a video's sound as your iPhone alarm
 
 URL: https://mysoundalarm.com/
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Wake to the
 chorus you
@@ -89,7 +89,7 @@ you like
 # How to set part of a song as your iPhone alarm
 
 URL: https://mysoundalarm.com/howto.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 How to set part of a song as your iPhone alarm
 The Clock app can use a song as an alarm, but it always plays from the beginning. There is no setting to start in the middle.
@@ -144,7 +144,7 @@ Other ways: A saved video · A TikTok sound
 # Support
 
 URL: https://mysoundalarm.com/support.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Support
 Questions, bug reports and ideas are welcome. Write to support@mysoundalarm.com in any language.
@@ -177,7 +177,7 @@ Requires iPhone with iOS 26 or later.
 # Privacy Policy
 
 URL: https://mysoundalarm.com/privacy.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Privacy Policy
 Last updated: 2026-11-28
@@ -200,7 +200,7 @@ If you have questions, contact us at support@mysoundalarm.com.
 # Turn a saved video into your iPhone alarm
 
 URL: https://mysoundalarm.com/video.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Saved a video? Wake up to it.
 Share it, pick a time. Done.
@@ -225,7 +225,7 @@ TikTok and CapCut are trademarks of their respective owners. My Sound Alarm is n
 # How to use a TikTok sound as your iPhone alarm | My Sound Alarm
 
 URL: https://mysoundalarm.com/tiktok-sound-alarm.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Use a TikTok sound as your iPhone alarm
 Download the video in TikTok, share it to My Sound Alarm, and pick the part you want to hear. It rings from your iPhone, even in Silent mode.
@@ -258,7 +258,7 @@ TikTok is a trademark of its owner. My Sound Alarm is not affiliated with TikTok
 # Reviews – My Sound Alarm
 
 URL: https://mysoundalarm.com/reviews.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Reviews
 4.7
@@ -321,7 +321,7 @@ Every written review so far, in the reviewer's own words (one shortened to its t
 # Updates – My Sound Alarm
 
 URL: https://mysoundalarm.com/updates.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Updates
 1.8.132026-12-22
@@ -344,7 +344,7 @@ Put your sounds in a playlist and wake up to a different one each time.
 # My Sound Alarm｜好きな曲のサビを iPhone のアラームに｜動画の音も
 
 URL: https://mysoundalarm.com/ja/
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 明日の朝は、
 好きなサビで
@@ -430,7 +430,7 @@ iOS 26 のファイルアプリの「着信音として使用」とは何が違�
 # iPhone で曲の好きな部分をアラームにする方法（サビ・GarageBand なし）
 
 URL: https://mysoundalarm.com/ja/howto.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 iPhone で曲の好きな部分をアラームにする方法
 時計アプリでも曲をアラームにできますが、鳴るのは曲の頭からです。途中から鳴らす設定はありません。
@@ -485,7 +485,7 @@ Apple の AlarmKit でアラームを登録するため、iOS 26 以降が必要
 # サポート
 
 URL: https://mysoundalarm.com/ja/support.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 サポート
 ご質問・不具合のご報告・ご要望は support@mysoundalarm.com までお送りください。どの言語でもかまいません。
@@ -518,7 +518,7 @@ iOS 26 以降の iPhone が必要です。
 # プライバシーポリシー
 
 URL: https://mysoundalarm.com/ja/privacy.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 プライバシーポリシー
 最終更新：2026-11-28
@@ -542,7 +542,7 @@ AlarmKit — 端末でアラームを登録するために使います。
 # 保存した動画の音をアラームにする方法（TikTok・CapCut・LINE）
 
 URL: https://mysoundalarm.com/ja/video.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 保存した動画を、そのままアラームに
 共有して、時刻を選ぶだけ。
@@ -567,7 +567,7 @@ TikTok、CapCut は各社の商標です。My Sound Alarm はこれらのサー�
 # TikTok の音を iPhone のアラームにする方法｜My Sound Alarm
 
 URL: https://mysoundalarm.com/ja/tiktok-sound-alarm.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 TikTok の音を iPhone のアラームにする
 TikTok で動画をダウンロードして、My Sound Alarm に共有します。鳴らしたい部分を選べば、マナーモードでもその音で鳴ります。
@@ -601,7 +601,7 @@ TikTok は各社の商標です。My Sound Alarm は TikTok と提携してい�
 # レビュー – My Sound Alarm
 
 URL: https://mysoundalarm.com/ja/reviews.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 レビュー
 4.7
@@ -669,7 +669,7 @@ Simply what I want for an alarm clock
 # 更新 – My Sound Alarm
 
 URL: https://mysoundalarm.com/ja/updates.html
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 更新の記録
 1.8.132026-12-22
